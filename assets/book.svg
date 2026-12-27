@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="0 0 32 32" shape-rendering="crispEdges">
+  <title>Tomilo</title>
+  <path fill="#281931" d="M1 7h3V5h9v1h2v1h2V6h2V5h9v2h3v20H19v2h-6v-2H1z"/>
+  <path fill="#cf4a56" d="M2 9h28v16H18v2h-4v-2H2z"/>
+  <path fill="#ff9567" d="M3 9h25v15H17v1h-2v-1H3z"/>
+  <path fill="#f3ad7a" d="M5 6h7v1h2v1h4V7h2V6h7v16h-9v1h-4v-1H5z"/>
+  <path fill="#ffe5ae" d="M5 6h7v1h2v1h1v14h-2v-1h-3v-1H5z"/>
+  <path fill="#fff3cd" d="M17 9h1V8h2V7h7v13h-6v1h-2v1h-2z"/>
+  <path fill="#ab635b" d="M6 10h5v1H6zm0 3h7v1H6zm0 3h6v1H6zm13-1h6v1h-6zm0 3h4v1h-4z"/>
+  <path fill="#df4c57" d="M21 6h4v8h-1v-1h-2v1h-1z"/>
+</svg>

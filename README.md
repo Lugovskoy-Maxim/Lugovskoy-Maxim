@@ -1,74 +1,36 @@
-<p align="center">
-  <img src="./icon/Hello_World.svg" alt="Добро пожаловать в профиль Максима Луговского" width="854" />
-</p>
-
-<h1 align="center">Максим Луговской</h1>
-
-<p align="center">
-  Full-stack разработчик · TypeScript · React · Next.js · NestJS
-</p>
-
-<p align="center">
-  <a href="https://t.me/tomilodev">Telegram</a>
-  ·
-  <a href="https://github.com/Lugovskoy-Maxim?tab=repositories">Проекты</a>
-  ·
-  <a href="#контакты">Контакты</a>
-</p>
-
----
-
-### О себе
-
-Создаю быстрые и удобные веб-приложения: от интерфейса до API, базы данных и сетевого взаимодействия. Люблю понятную архитектуру, аккуратный UX и решения, которые легко поддерживать и развивать.
-
-Сейчас работаю с современным JavaScript-стеком и внедряю AI-инструменты в ежедневную разработку.
-
-### Стек
-
-| Направление | Технологии |
-| :-- | :-- |
-| **Frontend** | TypeScript · JavaScript · React · Next.js · Redux Toolkit · Tailwind CSS · HTML5 · CSS3 · Sass · Webpack |
-| **Backend** | Node.js · NestJS · Express · REST API · Socket.io · JWT · Winston |
-| **Данные** | MongoDB · PostgreSQL · Prisma |
-| **Качество и инструменты** | Git · GitHub · Jest · ESLint · Prettier · Postman |
-
 <p>
-  <img src="https://skillicons.dev/icons?i=ts,js,html,css,sass,react,nextjs,redux,tailwind,webpack,nodejs,nestjs,mongodb,prisma,postgres,express,git,github,postman,jest&perline=11" alt="Полный стек: TypeScript, React, Next.js, Node.js, NestJS и базы данных" />
+  <picture>
+    <source media="(prefers-reduced-motion: reduce)" srcset="./assets/workspace.png">
+    <img src="./assets/workspace.svg" width="100%" alt="Максим Луговской · Full-stack разработчик">
+  </picture>
 </p>
 
-<details>
-  <summary><b>AI-инструменты</b></summary>
-  <br />
-  <img src="./icon/ai/claude.svg" alt="Claude" title="Claude" height="40" />
-  <img src="./icon/ai/codex.svg" alt="Codex" title="Codex" height="40" />
-  <img src="./icon/ai/cursor.svg" alt="Cursor" title="Cursor" height="40" />
-  <img src="./icon/ai/grok.svg" alt="Grok" title="Grok" height="40" />
-  <img src="./icon/ai/gemini.svg" alt="Gemini" title="Gemini" height="40" />
-</details>
+**Привет, я Максим Луговской.** Разрабатываю интерфейсы и API на TypeScript. Для Android пишу на Kotlin, для Windows и macOS — на C#.
 
-### Сетевой опыт
+[Написать в Telegram](https://t.me/tomilodev) · [English](./README.en.md)
 
-- Проектирование и интеграция REST API, авторизация через JWT.
-- Реалтайм-взаимодействие через Socket.io: события и двусторонняя связь клиент ↔ сервер.
-- Работа с клиент-серверной архитектурой, HTTP и настройкой взаимодействия сервисов.
+## <img src="./assets/key.svg" width="32" height="32" align="absmiddle" alt=""> Слог
 
-### Избранные проекты
+Наберите `ghbdtn` и нажмите пробел. Слог заменит слово на `привет` и переключит раскладку. Он также исправляет опечатки без подключения к интернету.
 
-| Проект | Описание | Стек |
-| :-- | :-- | :-- |
-| [Tomilo Lib](https://tomilo-lib.ru) | Онлайн-библиотека манхвы и маньхуа. | NestJS · MongoDB · Socket.io · Docker |
-| [Telegram-бот](https://github.com/Lugovskoy-Maxim/tomilo-lib-telegram-bot) | Уведомления читателям о новых главах. | Node.js · Telegram Bot API |
-| [PASS](https://github.com/Lugovskoy-Maxim/pass24front) | Система пропусков для бизнес-центра: заявки, ресепшн и контроль входа. | Next.js · NestJS · MongoDB · Docker |
+`C#` `.NET` `WPF` `Avalonia`
 
-### GitHub-активность
+[Как работает Слог](https://lugovskoy-maxim.github.io/slog-desktop/) · [Скачать](https://github.com/Lugovskoy-Maxim/slog-desktop/releases) · [Код Слога](https://github.com/Lugovskoy-Maxim/slog-desktop)
 
-<p>
-  <img src="https://github-readme-stats.vercel.app/api?username=Lugovskoy-Maxim&show_icons=true&hide_border=true&locale=ru&theme=transparent&rank_icon=github" alt="Статистика GitHub Максима Луговского" />
-</p>
+## <img src="./assets/book.svg" width="32" height="32" align="absmiddle" alt=""> Tomilo
 
-<img src="https://komarev.com/ghpvc/?username=Lugovskoy-Maxim&label=Просмотры+профиля&color=0e75b6&style=flat" alt="Просмотры профиля" />
+В **Tomilo Lib** можно начать читать мангу в браузере, продолжить с того же места на Android и скачать главы в дорогу. Когда выйдет новая глава, об этом сообщит Telegram-бот.
 
-### Контакты
+Для просмотра аниме я сделал **Tomilo Ani** с расписанием выхода серий. У обоих сервисов общий аккаунт.
 
-Напишите мне в [Telegram — @tomilodev](https://t.me/tomilodev), если хотите обсудить проект или сотрудничество.
+`TypeScript` `Next.js` `NestJS` `MongoDB` `Kotlin` `Jetpack Compose`
+
+[Tomilo Lib](https://tomilo-lib.ru) · [Tomilo Ani](https://tomilo-ani.ru) · [Android](https://tomilo-lib.ru/apps) · [Код бота](https://github.com/Lugovskoy-Maxim/tomilo-lib-telegram-bot)
+
+## <img src="./assets/pass.svg" width="32" height="32" align="absmiddle" alt=""> PASS24
+
+Арендатор заказывает пропуск в бизнес-центр для гостя, курьера или автомобиля. Сотрудники на ресепшене подтверждают заявку и отмечают время входа и выхода. Учётные записи и журнал посещений хранятся в разных базах MongoDB.
+
+`TypeScript` `Next.js` `NestJS` `MongoDB`
+
+[Код PASS24](https://github.com/Lugovskoy-Maxim/pass24front) · [Архитектура и роли](https://github.com/Lugovskoy-Maxim/pass24front/blob/main/docs/ARCHITECTURE.md)

@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="0 0 32 32" shape-rendering="crispEdges">
+  <title>PASS24</title>
+  <path fill="#1e1937" d="M10 1h5v3h2V1h5v5h-2v2h9v2h2v18h-2v2H3v-2H1V10h2V8h9V6h-2z"/>
+  <path fill="#9567e2" d="M12 1h2v3h1v2h2V4h1V1h2v4h-1v2h-1v3h10v1h1v15h-1v2H4v-2H3V11h1v-1h10V7h-1V5h-1z"/>
+  <path fill="#c6a9ff" d="M4 10h24v4H4z"/>
+  <path fill="#2c2344" d="M13 11h6v2h-6z"/>
+  <path fill="#fff0d6" d="M3 15h26v11H3z"/>
+  <path fill="#7952b0" d="M9 16h3v1h1v3h-1v1H9v-1H8v-3h1zM7 22h7v1h1v2H6v-2h1zM17 17h9v2h-9zM17 21h6v1h-6zM17 23h8v1h-8z"/>
+</svg>
