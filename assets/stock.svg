@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="0 0 32 32" shape-rendering="crispEdges">
+  <title>Склад</title>
+  <path fill="#291b30" d="M7 3h18v2h2v3h2v3h2v17h-2v2H3v-2H1V11h2V8h2V5h2z"/>
+  <path fill="#ffdb88" d="M8 5h16v2h2v3h2v1H4v-1h2V7h2z"/>
+  <path fill="#f6974c" d="M3 13h26v14H3z"/>
+  <path fill="#c1613b" d="M3 25h23V13h3v15H3zM14 5h4v6h-4z"/>
+  <path fill="#ffe999" d="M13 13h6v7h-2v-2h-2v2h-2zM5 21h7v4H5z"/>
+  <path fill="#572e37" d="M6 22h1v2H6zM8 22h2v2H8zM23 18h1v1h1v1h1v1h-2v3h-2v-3h-2v-1h1v-1h1v-1z"/>
+</svg>
